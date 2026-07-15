@@ -1,0 +1,65 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables
+.env
+.env.*
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Test and coverage
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ==========================
+# Node / React / Frontend
+# ==========================
+
+# NEVER commit node_modules — it's huge
+node_modules/
+frontend/node_modules/
+
+# Vite build output
+frontend/dist/
+dist/
+
+# Vite cache
+.vite/
+frontend/.vite/
+
+# ==========================
+# Data files
+# ==========================
+data/raw/*
+!data/raw/.gitkeep
+
+# ==========================
+# IDEs and OS
+# ==========================
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Large model / inference files (optional - comment out if you want to commit them)
+# ==========================
+# notebooks/idata_change_point.nc

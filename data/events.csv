@@ -1,0 +1,16 @@
+date,event,category,description
+1990-08-02,Gulf War / Iraq Invades Kuwait,Geopolitical,"Iraq's invasion of Kuwait disrupts oil supply, causing prices to double."
+1997-11-27,OPEC Jakarta Meeting,OPEC Policy,"OPEC raises production quotas despite the emerging Asian Financial Crisis, causing prices to plunge."
+1998-08-17,Russian Financial Crisis,Economic Shock,"Russia defaults on debt and devalues ruble, compounding global demand downturn."
+2001-09-11,9/11 Terrorist Attacks,Geopolitical,Terror attacks in the US lead to widespread travel bans and global demand concerns.
+2003-03-20,US Invasion of Iraq,Geopolitical,"US-led coalition invades Iraq, causing supply concerns and price volatility."
+2008-07-03,Commodities Bubble Peak,Economic Shock,Surging emerging market demand drives Brent prices to an all-time high of $147.50.
+2008-09-15,Lehman Brothers Bankruptcy,Economic Shock,Bankruptcy triggers global financial crisis and sharpest demand decline in decades; price collapses to $36.
+2011-02-15,Libyan Civil War / Arab Spring,Geopolitical,"Libyan production shuts down, driving Brent prices back above $100/bbl."
+2014-11-27,OPEC Market Share Shift,OPEC Policy,"OPEC decides not to cut production to defend market share against US shale, causing prices to crash."
+2016-11-30,OPEC+ Vienna Accord,OPEC Policy,OPEC and non-OPEC allies (OPEC+) agree to first coordinated cuts to reduce global glut.
+2019-09-14,Abqaiq-Khurais Drone Attacks,Geopolitical,Drone strikes on Saudi Aramco facilities temporarily suspend 5.7 million barrels/day of production.
+2020-03-06,OPEC-Russia Price War,OPEC Policy,Russia rejects additional cuts; Saudi Arabia increases production and slashes export prices.
+2020-03-11,COVID-19 Pandemic Declaration,Economic Shock,"WHO declares COVID-19 a pandemic, leading to global lockdowns and unprecedented oil demand collapse."
+2020-04-12,OPEC+ Record Production Cut,OPEC Policy,OPEC+ agrees to historic 9.7 million barrels/day cut to balance demand collapse.
+2022-02-24,Russia-Ukraine Invasion,Geopolitical,"Russia invades Ukraine, leading to sanctions on Russian energy and Brent spiking above $130/bbl."
